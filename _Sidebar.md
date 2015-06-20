@@ -1,1 +1,5 @@
-Test
+- Accueil
+- Guide d'installation
+ - Sur un serveur dédié
+ - Sur une machine en local
+- Guide d'utilisation
