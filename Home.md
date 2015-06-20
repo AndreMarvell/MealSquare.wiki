@@ -1,5 +1,3 @@
-# MealSquare
-
 ## Présentation du service
 
 MealSquare est une application web de gestion de recette permettant le stockage et la gestion de recettes de cuisines qui offrira plusieurs fonctionnalités parmi lesquelles : 
