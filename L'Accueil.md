@@ -1,1 +1,1 @@
-La page d'accueil contient plusieurs element qui doivent être définis dans le back-office de Mealsquare.
+ 
