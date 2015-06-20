@@ -1,4 +1,4 @@
-## Présentation du service
+## I. Présentation du service
 
 MealSquare est une application web de gestion de recette permettant le stockage et la gestion de recettes de cuisines qui offrira plusieurs fonctionnalités parmi lesquelles : 
 - Trouver une recette selon la nature du plat, sa complexité, etc. 
@@ -19,7 +19,7 @@ Cette population comprendra deux principales catégories de personnes :
 - Les simples visiteurs : Utilisateurs non actifs du service qui le visiteront pour consulter les différentes recettes.
 - Les éditeurs : Utilisateurs qui participeront activement sur le service en éditant des recettes et autres
 
-## Guide d'installation
+## II. Guide d'installation
 
 - [Télécharger le projet](https://github.com/AndreMarvell/MealSquare/wiki/Fork)
 - [Déploiement en production](https://github.com/AndreMarvell/MealSquare/wiki/Guide-d'installation-:-D%C3%A9ploiement-en-Production)
@@ -27,7 +27,7 @@ Cette population comprendra deux principales catégories de personnes :
 
 
 
-## Guide d'utilisation
+## III. Guide d'utilisation
 
 - [L'Accueil](https://github.com/AndreMarvell/MealSquare/wiki/L'Accueil)
 - [Le catalogue de recette](https://github.com/AndreMarvell/MealSquare/wiki/Recettes)
