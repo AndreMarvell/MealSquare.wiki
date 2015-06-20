@@ -1,4 +1,4 @@
--[Accueil]()
+- [Accueil]()
 - [Guide d'installation]()
  - [Déploiement en production](https://github.com/AndreMarvell/MealSquare/wiki/Guide-d'installation-:-D%C3%A9ploiement-en-Production)
  - [Déploiement en local]()
