@@ -23,4 +23,17 @@ Cette population comprendra deux principales catégories de personnes :
 
 ## Guide d'installation
 
-## Guide d'Utilisation
+- [Télécharger le projet](https://github.com/AndreMarvell/MealSquare/wiki/Fork)
+- [Déploiement en production](https://github.com/AndreMarvell/MealSquare/wiki/Guide-d'installation-:-D%C3%A9ploiement-en-Production)
+- [Déploiement en local](https://github.com/AndreMarvell/MealSquare/wiki/Deploiement-en-local)
+
+
+
+## Guide d'utilisation
+
+- [L'Accueil](https://github.com/AndreMarvell/MealSquare/wiki/L'Accueil)
+- [Le catalogue de recette](https://github.com/AndreMarvell/MealSquare/wiki/Recettes)
+- [Les ingrédients](https://github.com/AndreMarvell/MealSquare/wiki/Ingrédients)
+- [Les actualités](https://github.com/AndreMarvell/MealSquare/wiki/Blog)
+- [Le Profil](https://github.com/AndreMarvell/MealSquare/wiki/Gestion-du-Profil)
+- [La Recherche](https://github.com/AndreMarvell/MealSquare/wiki/Recherche)
