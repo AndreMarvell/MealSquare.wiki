@@ -8,9 +8,9 @@ MealSquare est une application web de gestion de recette permettant le stockage 
 
 ### Contexte du projet
 	
-Ce projet est né du simple constat qu’il est de nos jours difficile, pour les amateurs de cuisine, de préserver un ensemble de recettes, et cela aussi bien en format papier que numérique. 
-Même si il existe des services numériques de consultation de recettes, ceux-ci se concentrent essentiellement sur un ensemble de recettes préfaites et mises à la disposition des internautes sans pour autant vraiment donner la possibilité aux utilisateurs d’éditer leurs recettes et les partager avec les autres utilisateurs des plateformes. 
-	Ce service ambitionne d’y remédier en s’appuyant sur les nouvelles technologies mobiles et la généralisation des supports mobiles afin de créer un système documentaire qui permettra aux différents utilisateurs de créer, chercher et /ou gérer des recettes de cuisine sur un support numérique. 
+   Ce projet est né du simple constat qu’il est de nos jours difficile, pour les amateurs de cuisine, de préserver un ensemble de recettes, et cela aussi bien en format papier que numérique. Même si il existe des services numériques de consultation de recettes, ceux-ci se concentrent essentiellement sur un ensemble de recettes préfaites et mises à la disposition des internautes sans pour autant vraiment donner la possibilité aux utilisateurs d’éditer leurs recettes et les partager avec les autres utilisateurs des plateformes. 
+
+   Ce service ambitionne d’y remédier en s’appuyant sur les nouvelles technologies mobiles et la généralisation des supports mobiles afin de créer un système documentaire qui permettra aux différents utilisateurs de créer, chercher et /ou gérer des recettes de cuisine sur un support numérique. 
 
 ### Utilisateurs Cibles
 
