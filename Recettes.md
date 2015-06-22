@@ -51,11 +51,16 @@ Pour ajouter une recette en favoris, vous devez cliquer sur le bouton ***Ajouter
 
 ##### Commenter une recette
 
+![Commenter une recette](https://s-media-cache-ak0.pinimg.com/originals/a4/ff/e5/a4ffe5f751a42e5ca9ba2b4cf2d5494f.png)
 
+Il vous est possible de commenter une recette. Pour cela il vous suffit d'aller à la fin des instructions, vous pourrez ainsi renseigner les divers champs du formulaire et commenter la recette pour donner votre avis.
 
 ##### Imprimer une recette
 
 
+Pour imprimer une recette, il vous suffit de cliquer sur le bouton ***Imprimer*** de ***l'espace de partage***. Un nouvel onglet sera ouvert et la popup d'impression sera déclenchée automatiquement.
+
+![Imprimer](https://s-media-cache-ak0.pinimg.com/originals/85/13/df/8513dfc18df7823bb49b95ee8a9baa10.png)
 
 ## Edition de recette
 
