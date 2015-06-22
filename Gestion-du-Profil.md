@@ -1,5 +1,8 @@
+![Profil](https://s-media-cache-ak0.pinimg.com/originals/1a/bc/1d/1abc1d7cd33a8e29a8afbcc6865029a8.png)
+
 ### Modifier les infos
 
+![Modification profil](https://s-media-cache-ak0.pinimg.com/originals/5a/f2/86/5af2861024b52416a1d25d0114980cd8.png)
 
 Pour modifier vos informations personnelles générales (par exemple : sexe, coordonnées, relations, parcours professionnel et études) :
 
