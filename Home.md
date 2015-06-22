@@ -26,7 +26,8 @@ Vous souhaitez cloner le projet, l'installer et y apporter toutes les modificati
 Avant de commencer, rassurer vous d'avoir cloner ce repository. Si ce n'est pas encore fait, executer la commande suivante dans le Terminal
 ``` linux
 $ git clone git@github.com:AndreMarvell/MealSquare.git
-```  
+``` 
+ 
 
 Ensuite en fonction de vos besoins, cliquer sur le mode de déploiement voulu.
 
