@@ -1,4 +1,4 @@
-Votre profil est le recueil de vos recettes, recette favoris badges et autres informations qui vous représentent. Pour y accéder, vous devez vous authentifier et ensuite cliquer sur le bouton ***Mon Compte*** présent sur toutes les pages du site.
+Votre profil est le recueil de vos recettes, badges et autres informations qui vous représentent. Pour y accéder, vous devez vous authentifier et ensuite cliquer sur le bouton ***Mon Compte*** présent sur toutes les pages du site.
 
 ![Profil](https://s-media-cache-ak0.pinimg.com/originals/1a/bc/1d/1abc1d7cd33a8e29a8afbcc6865029a8.png)
 
