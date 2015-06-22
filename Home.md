@@ -21,13 +21,26 @@ Cette population comprendra deux principales catégories de personnes :
 
 ## II. Guide d'installation
 
-- [Télécharger le projet](https://github.com/AndreMarvell/MealSquare/wiki/Fork)
-- [Déploiement en production](https://github.com/AndreMarvell/MealSquare/wiki/Guide-d'installation-:-D%C3%A9ploiement-en-Production)
+Vous souhaitez cloner le projet, l'installer et y apporter toutes les modifications que vous désirez, suivez attentivement les instructions contenues dans ce guide pour effectuer l’installation de MealSquare dans les meilleures conditions.
+
+Avant de commencer, rassurer vous d'avoir cloner ce repository. Si ce n'est pas encore fait, executer la commande suivante dans le Terminal
+``` linux
+$ git clone git@github.com:AndreMarvell/MealSquare.git
+```  
+
+Ensuite en fonction de vos besoins, cliquer sur le mode de déploiement voulu.
+
 - [Déploiement en local](https://github.com/AndreMarvell/MealSquare/wiki/Deploiement-en-local)
+- [Déploiement en production](https://github.com/AndreMarvell/MealSquare/wiki/Guide-d'installation-:-D%C3%A9ploiement-en-Production)
 
 
 
 ## III. Guide d'utilisation
+
+Ce petit guide va vous permettre de vous
+familiariser avec toutes les fonctionnalités de la plateforme. 
+
+***NB:*** Il suffit de cliquer pour être redirigé vers le guide d'utilisation concerné
 
 - [L'Accueil](https://github.com/AndreMarvell/MealSquare/wiki/L'Accueil)
 - [Le catalogue de recette](https://github.com/AndreMarvell/MealSquare/wiki/Recettes)
