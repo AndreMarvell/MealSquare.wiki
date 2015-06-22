@@ -66,8 +66,24 @@ Pour imprimer une recette, il vous suffit de cliquer sur le bouton ***Imprimer**
 
 #### Ajouter une recette
 
+Si vous voulez ajouter une nouvelle recette, il vous suffit de cliquer sur le bouton ***Ajouter une recette*** présent sur toutes les pages du sites. Vous serez par la suite redirigé vers la page d'ajout d'une recette.
+
+![Ajouter une recette](https://s-media-cache-ak0.pinimg.com/originals/c6/91/0f/c6910fe4135d761814e12d2957f78994.png)
+
+Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer la recette.
 
 #### Modifier une recette
+
+Pour modifier une recette, vous pouvez simplement cliquer sur le bouton d'édition accessible: 
+
+- Sur la page d'affichage de la recette.
+- Sur toutes les pages affichant un listing de recette.
+
+Vous serez redirigé vers la fenêtre d'édition de la recette.
+
+![Edition recette](https://s-media-cache-ak0.pinimg.com/736x/91/db/78/91db7842fe63df11ba79315f62fb4f6d.jpg)
+
+***PS:*** le Vous devez impérativement être propriétaire de cette recette.
 
 
 #### Créer une version
@@ -76,7 +92,7 @@ Pour imprimer une recette, il vous suffit de cliquer sur le bouton ***Imprimer**
 
 Pour créer une version d'une recette, il vous suffit de cliquer sur le bouton de ***Créer une autre version de cette recette*** et vous serez redirigé vers la page d'ajout d'une version.
 
-***PS:*** Seul le propriétaire d'une recette peut en créer des versions.
+***PS:*** Seul le propriétaire d'une recette peut créer des versions de cette recette.
 
 #### Créer une variante
 
