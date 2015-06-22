@@ -2,7 +2,7 @@
 
 Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant : 
 - le menu avec des liens permettant de naviguer sur tout le site.
-- 3 principaux bouton de raccourci vers les principales fonctionnalités du site:
+- 3 principaux boutons de raccourci vers les principales fonctionnalités du site:
  - Ajouter une recette : 
  - Se connecter
  - Rechercher
@@ -35,4 +35,4 @@ Pour pouvoir naviguer aisément à travers les recettes nous avons prévu un blo
 ### Dernières recettes & dernières actualités
 
 ![Dernières recettes et actualités](https://s-media-cache-ak0.pinimg.com/originals/99/f2/c2/99f2c2a667a28215cbecdedd9dcbb37d.png)
-Enfin on trouve aussi quelques recettes les dernières recettes et actualités (limitées au nombre de 6) ajoutées sur le site.
+Enfin on trouve aussi les dernières recettes et actualités (limitées au nombre de 6) ajoutées sur le site.
