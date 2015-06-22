@@ -7,5 +7,6 @@
  - [Le catalogue de recette](https://github.com/AndreMarvell/MealSquare/wiki/Recettes)
  - [Les ingrédients](https://github.com/AndreMarvell/MealSquare/wiki/Ingrédients)
  - [Les actualités](https://github.com/AndreMarvell/MealSquare/wiki/Blog)
+ - [Raccourcis](https://github.com/AndreMarvell/MealSquare/wiki/Raccourcis)
  - [Le Profil](https://github.com/AndreMarvell/MealSquare/wiki/Gestion-du-Profil)
  - [La Recherche](https://github.com/AndreMarvell/MealSquare/wiki/Recherche)
