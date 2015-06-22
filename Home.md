@@ -27,8 +27,31 @@ Avant de commencer, rassurer vous d'avoir cloner ce repository. Si ce n'est pas 
 ``` linux
 $ git clone git@github.com:AndreMarvell/MealSquare.git
 ``` 
- 
 
+Ensuite créez un fichier parameters.yml dans le repertoire app/config/ que vous adapterez à vos besoin
+```yml
+# app/config/parameters.yml
+parameters:
+    database_driver: pdo_mysql
+    database_host: localhost
+    database_port: null
+    database_name: mealsquare
+    database_user: root
+    database_password: root
+    mailer_transport: smtp
+    mailer_host: 127.0.0.1
+    mailer_user: null
+    mailer_password: null
+    locale: fr
+    secret: #votre token symfony
+    debug_toolbar: true
+    debug_redirects: false
+    use_assetic_controller: true
+    unix_socket: /Applications/MAMP/tmp/mysql/mysql.sock
+    uri_media: /uploads/media
+````
+
+Ensuite faite un update de composer (qui va se charger de télécharger toutes les dépendances), puis un assets:install pour installer l'ensemble des ressources publiques des bundles.
 Ensuite en fonction de vos besoins, cliquer sur le mode de déploiement voulu.
 
 - [Déploiement en local](https://github.com/AndreMarvell/MealSquare/wiki/Deploiement-en-local)
