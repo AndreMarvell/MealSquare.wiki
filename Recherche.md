@@ -7,7 +7,7 @@ Comme on peut le voir, le bloc à gauche permet d'ajouter ou retirer des ingréd
 - Pour en ajouter, il suffit de cliquer sur ***Ajouter un ingrédient*** et remplir le champs autocomplété avec le nom de l'ingrédient. 
 - Pour en retirer, il vous suffit de cliquer sur le bouton "-" à la droite du champ et cela supprimera l'ingrédient de la recette
 
-Le Bloc de droite quant à lui, permet de spécifié les informations de la recette recherchée dont parmi : 
+Le Bloc de droite quant à lui, permet de spécifier les informations de la recette recherchée dont parmi : 
 - La difficulté
 - La spécialité
 - La catégorie
