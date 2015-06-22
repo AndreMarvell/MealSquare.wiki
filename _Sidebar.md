@@ -10,3 +10,4 @@
  - [Les actualités](https://github.com/AndreMarvell/MealSquare/wiki/Blog)
  - [Le Profil](https://github.com/AndreMarvell/MealSquare/wiki/Gestion-du-Profil)
  - [La Recherche](https://github.com/AndreMarvell/MealSquare/wiki/Recherche)
+ - [Contact](https://github.com/AndreMarvell/MealSquare/wiki/Contact)
