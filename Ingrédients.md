@@ -8,7 +8,7 @@ Pour afficher la liste des ingrédients, il suffit de cliquer sur Ingrédients d
 
 ![Affichage Ingredient](https://s-media-cache-ak0.pinimg.com/originals/16/2c/5c/162c5c169ffa252524f086575ec6b777.png)
 
-Affichant des informations sur les ingrédients, cette page est accessible soit à partir du listing de recette soit à partir d'une recette en cliquant sur un ingrédient.
+Affichant des informations sur les ingrédients, cette page est accessible soit à partir du listing d'ingrédients soit à partir d'une recette en cliquant sur un ingrédient.
 
 
 ### Description
