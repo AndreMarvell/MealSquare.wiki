@@ -17,7 +17,7 @@ Comme vous pouvez le remarquer sur le visuel ci-dessus, l'interface propose une 
 
 ### Recette à base de...
 
-Vous voulez savoir quels sont les recettes qu'il est possible de réaliser à partir de l'ingrédient consulté, et bien nous avons pensé à tout. En effet à droite de cette page, le site affiche la liste des recettes faites à partir de l'ingrédient consulté, toutes triées par popularité.
+Vous voulez savoir quelles sont les recettes qu'il est possible de réaliser à partir de l'ingrédient consulté, et bien nous avons pensé à tout. En effet à droite de cette page, le site affiche la liste des recettes faites à partir de l'ingrédient consulté, toutes triées par popularité.
 
 ### Techniques en  vidéo
 
