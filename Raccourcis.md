@@ -7,6 +7,6 @@ Pour pouvoir naviguer aisément à travers les recettes nous avons prévu des bl
 
 Présents sur la page d'accueil, le listing des recettes et des ingrédients, ces bloc contiennent  une liste d'icône qui au simple clic redirige vers la page ***Raccourci*** contenant une liste de recettes correspondant à cet icône (un ingrédient soit une spécialité ou un pays).
 
-***Exemple*** si vous cliquez sur l'icône bœuf vous allez être redirigé vers la page raccourci affichons l'ensemble des recettes contenant du bœuf.
+***Exemple:*** si vous cliquez sur l'icône bœuf vous allez être redirigé vers la page raccourci affichons l'ensemble des recettes contenant du bœuf.
 
 ![Page Raccourci](https://s-media-cache-ak0.pinimg.com/originals/68/6c/0d/686c0dfd3bc995884acdad53161ed179.png)
