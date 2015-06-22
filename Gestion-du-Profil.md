@@ -2,7 +2,6 @@
 
 ### Modifier les infos
 
-![Modification profil](https://s-media-cache-ak0.pinimg.com/originals/5a/f2/86/5af2861024b52416a1d25d0114980cd8.png)
 
 Pour modifier vos informations personnelles générales (par exemple : sexe, coordonnées, relations, parcours professionnel et études) :
 
@@ -11,7 +10,7 @@ Pour modifier vos informations personnelles générales (par exemple : sexe, coo
 
 Vous allez être redirigé vers la page de modification du profil et à partir de la vous pourrez modifier le/les champs que vous désirez changer et cliquez  sur Envoyer pour enregistrer la modification.
 
-
+![Modification profil](https://s-media-cache-ak0.pinimg.com/originals/5a/f2/86/5af2861024b52416a1d25d0114980cd8.png)
 
 ### Comment ajouter ou modifier une photo de profil ?
 
