@@ -53,7 +53,7 @@ parameters:
 
 Un update de composer (qui va se charger de télécharger toutes les dépendances), puis un assets:install pour installer l'ensemble des ressources publiques des bundles.
 
-Puis en fonction de vos besoins, cliquer sur le mode de déploiement voulu.
+Puis en fonction de vos besoins, cliquez sur le mode de déploiement voulu.
 
 - [Déploiement en local](https://github.com/AndreMarvell/MealSquare/wiki/Deploiement-en-local)
 - [Déploiement en production](https://github.com/AndreMarvell/MealSquare/wiki/Guide-d'installation-:-D%C3%A9ploiement-en-Production)
