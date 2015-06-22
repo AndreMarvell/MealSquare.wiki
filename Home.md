@@ -23,7 +23,7 @@ Cette population comprendra deux principales catégories de personnes :
 
 Vous souhaitez cloner le projet, l'installer et y apporter toutes les modifications que vous désirez, suivez attentivement les instructions contenues dans ce guide pour effectuer l’installation de MealSquare dans les meilleures conditions.
 
-Avant de commencer, rassurer vous d'avoir cloner ce repository. Si ce n'est pas encore fait, executer la commande suivante dans le Terminal
+Avant de commencer, rassurez vous d'avoir cloner ce repository. Si ce n'est pas encore fait, executez la commande suivante dans le Terminal
 ``` linux
 $ git clone git@github.com:AndreMarvell/MealSquare.git
 ``` 
@@ -51,8 +51,9 @@ parameters:
     uri_media: /uploads/media
 ````
 
-Ensuite faite un update de composer (qui va se charger de télécharger toutes les dépendances), puis un assets:install pour installer l'ensemble des ressources publiques des bundles.
-Ensuite en fonction de vos besoins, cliquer sur le mode de déploiement voulu.
+Un update de composer (qui va se charger de télécharger toutes les dépendances), puis un assets:install pour installer l'ensemble des ressources publiques des bundles.
+
+Puis en fonction de vos besoins, cliquer sur le mode de déploiement voulu.
 
 - [Déploiement en local](https://github.com/AndreMarvell/MealSquare/wiki/Deploiement-en-local)
 - [Déploiement en production](https://github.com/AndreMarvell/MealSquare/wiki/Guide-d'installation-:-D%C3%A9ploiement-en-Production)
