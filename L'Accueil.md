@@ -11,11 +11,16 @@ Si vous êtes déjà inscrit cette première page vous affichera des boutons pou
 
 ### Les chiffres de MealSquare
 
-L'un des éléments affichés sur la page d'accueil et l'ensemble des chiffres deux 1000, square
-Ce blog affiche le nombre de recettes ingrédients de membres d'articles de photos et des vidéos totale qui il y a sur la plate-forme.
+![Les Chiffres](https://s-media-cache-ak0.pinimg.com/originals/29/69/ee/2969ee923c6ec01923313910a638fffa.png)
+
+L'un des éléments affichés sur la page d'accueil sont les statistiques de MealSquare.
+Ce bloc affiche le nombre de recettes ingrédients de membres d'articles de photos et des vidéos totale qui il y a sur la plate-forme.
 
 ### Les recettes phares
-On retrouve aussi sur la page d'accueil plusieurs types de recettes mise en avant par les administrateurs du site dont :
+
+![Les recettes phares](https://s-media-cache-ak0.pinimg.com/originals/17/26/7c/17267cde268e44101367eff1710206f0.png)
+
+On retrouve aussi sur la page d'accueil plusieurs types de recettes mise en avant par les administrateurs du site et consultable au simple clic, dont:
 - La recette du jour
 - La recette de la semaine
 - La recette du mois
@@ -23,10 +28,9 @@ On retrouve aussi sur la page d'accueil plusieurs types de recettes mise en avan
 - Le grand classique
 
 ### Raccourcis
-Pour pouvoir naviguer aisément à travers les recettes nous avons prévu un bloc permettant de choisir quel type de recettes vous intéresse. 
-Comme vous pouvez le voir ce blog contient une liste Deacon qui lorsqu'ils sont cliquez Rue dirige vers la page raccourci contenant une liste de recettes correspondant à cet icône donc soit un mail soit une spécialité ou un pays.
-Par exemple si vous cliquez sur l'icône bœuf vous allez être redirigé vers la page raccourci affichons l'ensemble des recettes contenant du bœuf.
-En dessous de ce bloc on trouve le bloc non membres qui afficher les six derniers nouveaux membres sur la plate-forme.
+
+Pour pouvoir naviguer aisément à travers les recettes nous avons prévu un bloc permettant de choisir quel type de recettes vous intéresse. Pour pour plus d'informations sur cette fonctionnalité [cliquez ici](https://github.com/AndreMarvell/MealSquare/wiki/Raccourcis)
+
 
 ### Dernières recettes & dernières actualités
 
