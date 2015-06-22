@@ -5,7 +5,7 @@
 - [Guide d'utilisation](https://github.com/AndreMarvell/MealSquare/wiki#iii-guide-dutilisation)
  - [L'Accueil](https://github.com/AndreMarvell/MealSquare/wiki/L'Accueil)
  - [Le catalogue de recette](https://github.com/AndreMarvell/MealSquare/wiki/Recettes)
-  - [Raccourcis](https://github.com/AndreMarvell/MealSquare/wiki/Raccourcis)
+ - [Raccourcis](https://github.com/AndreMarvell/MealSquare/wiki/Raccourcis)
  - [Les ingrédients](https://github.com/AndreMarvell/MealSquare/wiki/Ingrédients)
  - [Les actualités](https://github.com/AndreMarvell/MealSquare/wiki/Blog)
  - [Le Profil](https://github.com/AndreMarvell/MealSquare/wiki/Gestion-du-Profil)
