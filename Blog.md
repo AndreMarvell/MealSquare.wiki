@@ -10,7 +10,7 @@ Pour afficher la liste des actualités, il suffit de cliquer sur Actualités dan
 
 Affichant des informations sur l'actualité consultée, cette page est accessible soit à partir du listing d'actus soit à partir de la page d'accueil, dans la rubrique derniers articles.
 
-Vous recherchez d'autres actualités de la même catégorie, pas de panique, il vous suffit de choisir une catégorie dans le bloc à droite et vous serez redirigé vers la liste des articles du même genre.
+Vous recherchez d'autres actualités de la même catégorie ? Pas de panique, il vous suffit de choisir une catégorie dans le bloc à droite et vous serez redirigé vers la liste des articles du même genre.
 
 #### Commentaires
 
