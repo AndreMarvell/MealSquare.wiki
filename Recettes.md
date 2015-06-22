@@ -1,0 +1,71 @@
+## Listing
+
+Pour afficher la liste des recettes, il suffit de cliquer sur Recettes dans la barre de navigation. Cette page affiche l'ensemble des recettes triées par ordre alphabétique et paginées à raison de 20 recettes par page. Pour afficher une recette il vous suffit de cliquer sur son image.
+
+![Listing recette](https://s-media-cache-ak0.pinimg.com/originals/1f/eb/53/1feb5342a832abd7f5cfbdc2779842cd.png)
+
+## Affichage
+
+Affichant l'ensemble des informations sur les recettes, cette page est accessible soit à partir du listing de recette soit à partir toutes les autres pages du sites listant des recettes. 
+
+L'interface de cette fenêtre n'est pas la même en mode ***connecté*** et ***non connecté***
+
+##### En étant non connecté
+
+![Recette](https://s-media-cache-ak0.pinimg.com/originals/e1/3d/e2/e13de293cd37569418286edb8034f2a4.png)
+
+Lorsque vous n'êtes pas connecté sur MealSquare, la consultation d'une recette ne vous affiche que des informations de bases. Vous ne pouvez pas vraiment interagir avec le site pour noter, aimer ou ajouter une recette à vos favoris.  
+
+##### En étant connecté et non propriétaire de la recette
+
+![Recette](https://s-media-cache-ak0.pinimg.com/originals/45/a5/79/45a5799ac2c4419c3fa385aa8050e925.png)
+
+Lorsque vous consultez une recette dont vous n'êtes pas le proprietaire, certaines informations sont omises, c'est le cas par exemple de : 
+- La liste des versions de la recette
+- Les boutons d'édition et de suppression qui sont désactivé
+
+##### En étant connecté et propriétaire de la recette
+
+![Recette](https://s-media-cache-ak0.pinimg.com/originals/07/59/f3/0759f31b13f93f2a13401a175afbf99c.png)
+
+Lorsque vous consultez une recette que vous avez ajouté, plusieurs informations supplémentaires vous sont affichée, dont parmi : 
+- La liste des versions de la recette
+- Les boutons d'édition et de suppression sont activés
+
+##### Accéder aux ingrédients
+
+Pour pouvoir consulter les ingrédients composant une recette, vous avez juste à cliquer sur un ingrédient et vous serez redirigé vers la page de cet ingrédient.
+
+##### Aimer une recette
+
+Pour aimer une recette, vous pouvez cliquer sur le bouton ***J'aime*** dans ***l'espace de partage***. Vous devez cependant être connecté pour effectuer cette action.
+
+
+##### Noter une recette
+
+Pour attribuer une note à une recette, vous devez choisir une note de 1 à 5 et cliquer dessus. Cela attribuera automatiquement la note à la recette, sans que la page soit rechargée. Vous devez cependant être connecté pour effectuer cette action.
+
+##### Ajouter une recette en favoris
+
+Pour ajouter une recette en favoris, vous devez cliquer sur le bouton ***Ajouter à mes favoris*** dans la zone d'édition de la recette. Vous devez cependant être connecté pour effectuer cette action.
+
+##### Commenter une recette
+
+
+
+##### Imprimer une recette
+
+
+
+## Edition de recette
+
+##### Ajouter une recette
+
+
+##### Modifier une recette
+
+
+##### Créer une variante
+
+
+##### Créer une version
