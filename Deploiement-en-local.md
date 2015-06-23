@@ -31,32 +31,21 @@ Pour pouvoir héberger l'application en local nous utiliserons l'outil Wamp .
 - Création automatique d’un répertoire « www » lors de l’installation (typiquement c:\wamp\www).
 - Créez un sous répertoire pour votre projet et déposez-y vos fichiers PHP
 - Cliquez sur le lien « Localhost » du menu de WampServer ou ouvrez votre navigateur préféré, et allez à l’adresse http://localhost
-- Cliquer sur "phpMyAdmin"
-- Créer la base de données "mealsquare"
 
 ## 2. Installation de NetBeans
 
-Lien de telechargement[Netbeans](http://www.oracle.com/technetwork/java/javase/downloads/jdk-netbeans-jsp-142931.html)
-      
-## 3.Configuration de la variable d'environnement PHP 
+Pour pouvoir éditer le code source de Mealsquare nous utiliserons l'outil NetBeans
 
-Sélectionnez Ordinateur dans le menu Démarrer.
-Choisissez Propriétés du système dans le menu contextuel.
-Dans l'onglet Avancé, cliquez sur les paramètres système avancés.
-Cliquez sur Variables d'environnement, puis, sous Variables système, recherchez la valeur PATH et cliquez dessus.
-Dans la fenêtre d'édition, modifiez PATH en ajoutant l'emplacement de la classe à la valeur de PATH. Si l'élément PATH n'est pas disponible, vous pouvez ajouter une nouvelle variable et ajouter PATH en tant que nom et l'emplacement de la classe en tant que valeur.
-Ouvrez à nouveau la fenêtre d'invite de commande "saisir cmd dans la barre de recherche de windows" et exécutez votre code php (exemple php).
+### Installation
 
-## 4.Créer un compte Github et faire un Fork du projet Mealsquare.
+[Lien de l'outil netbeans](https://netbeans.org/downloads/)
 
-## 5.Créer un clone du projet dans NetBeans
+### Importer le projet dans l'éditeur NetBeans.
 
-## Installez Git et configurer la variable d'environnement
-
-## Parametrer composer et lancer l'install des vendors
-
-## Creer les dossier uploads, temp, et media
-
-
-
-
+  - Faire un clone du projet github
+  - Parametrer Composer
+  - Faire un sel update du projet (Pour effectuer la mise à jour des différents composants )
+  - Editer le fichier parameters.yml
+  - créer la base de données "mealsquare" dans Wamp.
+  - Faire un php app/console 
+  
