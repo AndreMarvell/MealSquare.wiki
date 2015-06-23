@@ -48,3 +48,5 @@ Dans la fenêtre d'édition, modifiez PATH en ajoutant l'emplacement de la class
 Ouvrez à nouveau la fenêtre d'invite de commande "saisir cmd dans la barre de recherche de windows" et exécutez votre code php (exemple php).
 
 ## 4.Créer un compte Github et faire un Fork du projet Mealsquare.
+
+## 5.Créer un clone du projet dans NetBeans
