@@ -14,6 +14,8 @@ Ce tutoriel suppose que :
 Pour pouvoir héberger l'application en local nous utiliserons l'outil Wamp .
 ![Wamp](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkUMoZ-Av33q7vd0c_lfSTIgq16s0R7KZ6XKOmb4kG1v18_Z9p)
 
+[Lien de téléchargement](http://www.wampserver.com/#wampserver-32-bits-php-5-5)
+
 *WampServer est une plate-forme de développement Web sous Windows pour des applications Web dynamiques à l’aide du serveur Apache2, du langage de scripts PHP et d’une base de données MySQL. Il possède également PHPMyAdmin pour gérer plus facilement vos bases de données.*
 
 ### Installation
