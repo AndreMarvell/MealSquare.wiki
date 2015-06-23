@@ -50,3 +50,13 @@ Ouvrez à nouveau la fenêtre d'invite de commande "saisir cmd dans la barre de 
 ## 4.Créer un compte Github et faire un Fork du projet Mealsquare.
 
 ## 5.Créer un clone du projet dans NetBeans
+
+## Installez Git et configurer la variable d'environnement
+
+## Parametrer composer et lancer l'install des vendors
+
+## Creer les dossier uploads, temp, et media
+
+
+
+
