@@ -9,7 +9,7 @@ Ce tutoriel suppose que :
 - Vous avez les droits d'accès administrateur sur votre machine.
 - Vous avez réalisé un fork du projet.
 
-## 1. Installation & Mise en place du serveur Wamp (platefomre windows) ou Mamp (plateforme Mac)
+## 1. Installation & Mise en place du serveur Wamp (platefomre windows) ou Mamp (plateforme Mac) ou xampp (plateforme linux)
 
 Pour pouvoir héberger l'application en local nous utiliserons l'outil Wamp .
 
@@ -18,6 +18,7 @@ Pour pouvoir héberger l'application en local nous utiliserons l'outil Wamp .
 
 *WampServer est une plate-forme de développement Web sous Windows pour des applications Web dynamiques à l’aide du serveur Apache2, du langage de scripts PHP et d’une base de données MySQL. Il possède également PHPMyAdmin pour gérer plus facilement vos bases de données.*
 
+*Installation
 
 
 ## 2. Déploiement
